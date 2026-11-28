@@ -12,7 +12,7 @@
     <link rel="preload" href="fonts/FCMahaNakhonFlat-Regular.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="kk/tokens.css?v=1">
     <link rel="stylesheet" href="kk/kk.css?v=1">
-    <link rel="stylesheet" href="style.css?v=kk-1">
+    <link rel="stylesheet" href="style.css?v=kk-12">
 </head>
 
 <body>
@@ -21,108 +21,178 @@
         <symbol id="kk-minus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/></symbol>
         <symbol id="kk-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14"/><path d="M5 12h14"/></symbol>
         <symbol id="kk-arrow-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16"/><path d="m14 6 6 6-6 6"/></symbol>
-        <symbol id="kk-tip" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 21h4"/><path d="M12 3a6 6 0 0 0-3.6 10.8c.7.5 1.1 1.3 1.1 2.2h5c0-.9.4-1.7 1.1-2.2A6 6 0 0 0 12 3z"/></symbol>
     </svg>
-
-    <header class="kk-topbar">
-        <a class="kk-brand" href="https://www.klawkla.com/">
-            <img class="kk-brand-mark" src="images/logo.webp" alt="แกล้วกล้า" width="32" height="32">
-            <span class="kk-brand-name">KLAWKLA</span>
-        </a>
-        <p class="kk-topbar-title">ค่าอัปเกรดอุปกรณ์ผู้กล้า</p>
-    </header>
 
     <main class="kk-page">
         <div class="kk-pagehead">
             <p class="kk-eyebrow">อุปกรณ์ผู้กล้า</p>
             <h1 class="kk-pagehead-title">ค่าอัปเกรดอุปกรณ์ผู้กล้า</h1>
             <p class="kk-pagehead-sub">คำนวณแร่ที่ต้องใช้อัปเกรดอุปกรณ์ ทั้ง<span class="kk-keep">คอมมอน</span>และ<span class="kk-keep">อีปิค</span> พร้อมราคาเทียบเพชร</p>
-            <div class="kk-pagehead-meta">
-                <span class="kk-tag kk-tag--outline"><span class="kk-keep">คอมมอน</span>&nbsp;L1–18</span>
-                <span class="kk-tag kk-tag--outline"><span class="kk-keep">อีปิค</span>&nbsp;L1–27</span>
-            </div>
         </div>
 
-        <section class="kk-card" aria-labelledby="calc-title">
+        <section class="kk-card" aria-labelledby="common-title">
+            <header class="kk-card-head">
+                <p class="kk-eyebrow">ตารางค่าอัปเกรด · เลเวล 1–18</p>
+                <h2 class="kk-card-title" id="common-title">อุปกรณ์คอมมอน</h2>
+                <p class="kk-card-hint"><span>ตัวเลขคือแร่ที่ใช้อัปเกรดขึ้นเลเวลนั้น แถวที่เน้นคือเลเวลที่ต้องใช้แร่เรืองรอง</span></p>
+            </header>
+            <div class="kk-table-wrap">
+                <table class="kk-table">
+                    <thead>
+                        <tr><th scope="col">เลเวล</th><th scope="col"><span class="kk-th-icon"><img src="images/shiny-ore.webp" alt="" width="22" height="22">แร่วิบวับ</span></th><th scope="col"><span class="kk-th-icon"><img src="images/glowy-ore.webp" alt="" width="22" height="22">แร่เรืองรอง</span></th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td><span class="kk-lv">2</span></td><td>120</td><td class="is-zero">0</td></tr>
+                        <tr class="is-key"><td><span class="kk-lv">3</span></td><td>240</td><td>20</td></tr>
+                        <tr><td><span class="kk-lv">4</span></td><td>400</td><td class="is-zero">0</td></tr>
+                        <tr><td><span class="kk-lv">5</span></td><td>600</td><td class="is-zero">0</td></tr>
+                        <tr class="is-key"><td><span class="kk-lv">6</span></td><td>840</td><td>100</td></tr>
+                        <tr><td><span class="kk-lv">7</span></td><td>1,120</td><td class="is-zero">0</td></tr>
+                        <tr><td><span class="kk-lv">8</span></td><td>1,440</td><td class="is-zero">0</td></tr>
+                        <tr class="is-key"><td><span class="kk-lv">9</span></td><td>1,800</td><td>200</td></tr>
+                        <tr><td><span class="kk-lv">10</span></td><td>1,900</td><td class="is-zero">0</td></tr>
+                        <tr><td><span class="kk-lv">11</span></td><td>2,000</td><td class="is-zero">0</td></tr>
+                        <tr class="is-key"><td><span class="kk-lv">12</span></td><td>2,100</td><td>400</td></tr>
+                        <tr><td><span class="kk-lv">13</span></td><td>2,200</td><td class="is-zero">0</td></tr>
+                        <tr><td><span class="kk-lv">14</span></td><td>2,300</td><td class="is-zero">0</td></tr>
+                        <tr class="is-key"><td><span class="kk-lv">15</span></td><td>2,400</td><td>600</td></tr>
+                        <tr><td><span class="kk-lv">16</span></td><td>2,500</td><td class="is-zero">0</td></tr>
+                        <tr><td><span class="kk-lv">17</span></td><td>2,600</td><td class="is-zero">0</td></tr>
+                        <tr class="is-key"><td><span class="kk-lv">18</span></td><td>2,700</td><td>600</td></tr>
+                    </tbody>
+                    <tfoot>
+                        <tr><th scope="row">รวม</th><td>27,260</td><td>1,920</td></tr>
+                    </tfoot>
+                </table>
+            </div>
+        </section>
+
+        <section class="kk-card" aria-labelledby="epic-title">
+            <header class="kk-card-head">
+                <p class="kk-eyebrow">ตารางค่าอัปเกรด · เลเวล 1–27</p>
+                <h2 class="kk-card-title" id="epic-title">อุปกรณ์อีปิค</h2>
+                <p class="kk-card-hint"><span>แถวที่เน้นคือเลเวลที่ต้องใช้แร่เรืองรองหรือแร่ประกายดาว</span></p>
+            </header>
+            <div class="kk-table-wrap">
+                <table class="kk-table">
+                    <thead>
+                        <tr><th scope="col">เลเวล</th><th scope="col"><span class="kk-th-icon"><img src="images/shiny-ore.webp" alt="" width="22" height="22">แร่วิบวับ</span></th><th scope="col"><span class="kk-th-icon"><img src="images/glowy-ore.webp" alt="" width="22" height="22">แร่เรืองรอง</span></th><th scope="col"><span class="kk-th-icon"><img src="images/starry-ore.webp" alt="" width="22" height="22">แร่ประกายดาว</span></th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td><span class="kk-lv">2</span></td><td>120</td><td class="is-zero">0</td><td class="is-zero">0</td></tr>
+                        <tr class="is-key"><td><span class="kk-lv">3</span></td><td>240</td><td>20</td><td class="is-zero">0</td></tr>
+                        <tr><td><span class="kk-lv">4</span></td><td>400</td><td class="is-zero">0</td><td class="is-zero">0</td></tr>
+                        <tr><td><span class="kk-lv">5</span></td><td>600</td><td class="is-zero">0</td><td class="is-zero">0</td></tr>
+                        <tr class="is-key"><td><span class="kk-lv">6</span></td><td>840</td><td>100</td><td class="is-zero">0</td></tr>
+                        <tr><td><span class="kk-lv">7</span></td><td>1,120</td><td class="is-zero">0</td><td class="is-zero">0</td></tr>
+                        <tr><td><span class="kk-lv">8</span></td><td>1,440</td><td class="is-zero">0</td><td class="is-zero">0</td></tr>
+                        <tr class="is-key"><td><span class="kk-lv">9</span></td><td>1,800</td><td>200</td><td>10</td></tr>
+                        <tr><td><span class="kk-lv">10</span></td><td>1,900</td><td class="is-zero">0</td><td class="is-zero">0</td></tr>
+                        <tr><td><span class="kk-lv">11</span></td><td>2,000</td><td class="is-zero">0</td><td class="is-zero">0</td></tr>
+                        <tr class="is-key"><td><span class="kk-lv">12</span></td><td>2,100</td><td>400</td><td>20</td></tr>
+                        <tr><td><span class="kk-lv">13</span></td><td>2,200</td><td class="is-zero">0</td><td class="is-zero">0</td></tr>
+                        <tr><td><span class="kk-lv">14</span></td><td>2,300</td><td class="is-zero">0</td><td class="is-zero">0</td></tr>
+                        <tr class="is-key"><td><span class="kk-lv">15</span></td><td>2,400</td><td>600</td><td>30</td></tr>
+                        <tr><td><span class="kk-lv">16</span></td><td>2,500</td><td class="is-zero">0</td><td class="is-zero">0</td></tr>
+                        <tr><td><span class="kk-lv">17</span></td><td>2,600</td><td class="is-zero">0</td><td class="is-zero">0</td></tr>
+                        <tr class="is-key"><td><span class="kk-lv">18</span></td><td>2,700</td><td>600</td><td>50</td></tr>
+                        <tr><td><span class="kk-lv">19</span></td><td>2,800</td><td class="is-zero">0</td><td class="is-zero">0</td></tr>
+                        <tr><td><span class="kk-lv">20</span></td><td>2,900</td><td class="is-zero">0</td><td class="is-zero">0</td></tr>
+                        <tr class="is-key"><td><span class="kk-lv">21</span></td><td>3,000</td><td>600</td><td>100</td></tr>
+                        <tr><td><span class="kk-lv">22</span></td><td>3,100</td><td class="is-zero">0</td><td class="is-zero">0</td></tr>
+                        <tr><td><span class="kk-lv">23</span></td><td>3,200</td><td class="is-zero">0</td><td class="is-zero">0</td></tr>
+                        <tr class="is-key"><td><span class="kk-lv">24</span></td><td>3,300</td><td>600</td><td>120</td></tr>
+                        <tr><td><span class="kk-lv">25</span></td><td>3,400</td><td class="is-zero">0</td><td class="is-zero">0</td></tr>
+                        <tr><td><span class="kk-lv">26</span></td><td>3,500</td><td class="is-zero">0</td><td class="is-zero">0</td></tr>
+                        <tr class="is-key"><td><span class="kk-lv">27</span></td><td>3,600</td><td>600</td><td>150</td></tr>
+                    </tbody>
+                    <tfoot>
+                        <tr><th scope="row">รวม</th><td>56,060</td><td>3,720</td><td>480</td></tr>
+                    </tfoot>
+                </table>
+            </div>
+        </section>
+
+        <section class="kk-card" aria-labelledby="price-title">
+            <header class="kk-card-head">
+                <p class="kk-eyebrow">ราคาแร่ในร้านค้า</p>
+                <h2 class="kk-card-title" id="price-title">ราคาเพชร</h2>
+            </header>
+            <div class="kk-table-wrap ec-price-table">
+                <table class="kk-table ec-price">
+                    <thead>
+                        <tr><th scope="col">แร่</th><th scope="col">เพชร ต่อ 1 แร่</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td><span class="ec-ore-name"><img src="images/shiny-ore.webp" alt="" width="22" height="22">แร่วิบวับ</span></td><td class="ec-gem-val">0.5</td></tr>
+                        <tr><td><span class="ec-ore-name"><img src="images/glowy-ore.webp" alt="" width="22" height="22">แร่เรืองรอง</span></td><td class="ec-gem-val">3</td></tr>
+                        <tr><td><span class="ec-ore-name"><img src="images/starry-ore.webp" alt="" width="22" height="22">แร่ประกายดาว</span></td><td class="ec-gem-val">20</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="kk-stats ec-price-cards">
+                <div class="kk-stat kk-stat--shiny">
+                    <span class="kk-stat-label"><img src="images/shiny-ore.webp" alt="" width="24" height="24">แร่วิบวับ</span>
+                    <span class="kk-stat-value">0.5</span>
+                    <span class="kk-stat-sub">เพชร ต่อ 1 แร่</span>
+                </div>
+                <div class="kk-stat kk-stat--glowy">
+                    <span class="kk-stat-label"><img src="images/glowy-ore.webp" alt="" width="24" height="24">แร่เรืองรอง</span>
+                    <span class="kk-stat-value">3</span>
+                    <span class="kk-stat-sub">เพชร ต่อ 1 แร่</span>
+                </div>
+                <div class="kk-stat kk-stat--starry">
+                    <span class="kk-stat-label"><img src="images/starry-ore.webp" alt="" width="24" height="24">แร่ประกายดาว</span>
+                    <span class="kk-stat-value">20</span>
+                    <span class="kk-stat-sub">เพชร ต่อ 1 แร่</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="kk-card ec-calc" aria-labelledby="calc-title">
             <header class="kk-card-head">
                 <p class="kk-eyebrow">เครื่องมือคำนวณ</p>
-                <h2 class="kk-card-title" id="calc-title">คำนวณแร่ที่ต้องใช้</h2>
+                <h2 class="kk-card-title" id="calc-title">คำนวณแร่และเพชร</h2>
             </header>
-
-            <div class="kk-seg" role="tablist" aria-label="ประเภทอุปกรณ์">
-                <button class="kk-seg-opt" type="button" role="tab" data-type="common" aria-selected="true">คอมมอน <span class="kk-seg-sub">L1–18</span></button>
-                <button class="kk-seg-opt" type="button" role="tab" data-type="epic" aria-selected="false">อีปิค <span class="kk-seg-sub">L1–27</span></button>
+            <div class="kk-seg kk-seg--block" role="group" aria-label="ประเภทอุปกรณ์">
+                <button class="kk-seg-opt" type="button" data-type="common" aria-pressed="true">อุปกรณ์คอมมอน</button>
+                <button class="kk-seg-opt" type="button" data-type="epic" aria-pressed="false">อุปกรณ์อีปิค</button>
             </div>
-
             <div class="kk-range">
                 <div class="kk-field">
                     <label class="kk-label" for="fromLv">เลเวลปัจจุบัน</label>
                     <div class="kk-stepper">
                         <button class="kk-stepper-key" type="button" data-target="fromLv" data-step="-1" aria-label="ลดเลเวลปัจจุบัน"><svg class="kk-icon" aria-hidden="true"><use href="#kk-minus"/></svg></button>
-                        <input class="kk-stepper-input" id="fromLv" type="number" value="1" inputmode="numeric" />
+                        <input class="kk-stepper-input" id="fromLv" type="number" inputmode="numeric" min="1" max="17" value="1" aria-describedby="fromHint">
                         <button class="kk-stepper-key" type="button" data-target="fromLv" data-step="1" aria-label="เพิ่มเลเวลปัจจุบัน"><svg class="kk-icon" aria-hidden="true"><use href="#kk-plus"/></svg></button>
                     </div>
+                    <p class="kk-field-hint" id="fromHint">1–17</p>
                 </div>
                 <span class="kk-range-arrow" aria-hidden="true"><svg class="kk-icon"><use href="#kk-arrow-right"/></svg></span>
                 <div class="kk-field">
-                    <label class="kk-label" for="toLv">อัปเกรดถึงเลเวล</label>
+                    <label class="kk-label" for="toLv">เลเวลปลายทาง</label>
                     <div class="kk-stepper">
-                        <button class="kk-stepper-key" type="button" data-target="toLv" data-step="-1" aria-label="ลดเลเวลเป้าหมาย"><svg class="kk-icon" aria-hidden="true"><use href="#kk-minus"/></svg></button>
-                        <input class="kk-stepper-input" id="toLv" type="number" value="18" inputmode="numeric" />
-                        <button class="kk-stepper-key" type="button" data-target="toLv" data-step="1" aria-label="เพิ่มเลเวลเป้าหมาย"><svg class="kk-icon" aria-hidden="true"><use href="#kk-plus"/></svg></button>
+                        <button class="kk-stepper-key" type="button" data-target="toLv" data-step="-1" aria-label="ลดเลเวลปลายทาง"><svg class="kk-icon" aria-hidden="true"><use href="#kk-minus"/></svg></button>
+                        <input class="kk-stepper-input" id="toLv" type="number" inputmode="numeric" min="2" max="18" value="18" aria-describedby="toHint">
+                        <button class="kk-stepper-key" type="button" data-target="toLv" data-step="1" aria-label="เพิ่มเลเวลปลายทาง"><svg class="kk-icon" aria-hidden="true"><use href="#kk-plus"/></svg></button>
                     </div>
+                    <p class="kk-field-hint" id="toHint">2–18</p>
                 </div>
             </div>
-
-            <div class="kk-chips" aria-label="ช่วงเลเวลด่วน">
-                <button class="kk-chip" type="button" data-preset="all">1 → สูงสุด</button>
-                <button class="kk-chip" type="button" data-preset="to-max">เลเวลนี้ → สูงสุด</button>
-                <button class="kk-chip" type="button" data-preset="next">อีก 1 เลเวล</button>
+            <div class="kk-table-wrap">
+                <table class="kk-table ec-calc-table" aria-live="polite">
+                    <thead>
+                        <tr><th scope="col"><span class="kk-sr">รายการ</span></th><th scope="col"><span class="kk-th-icon"><img src="images/shiny-ore.webp" alt="" width="22" height="22">แร่วิบวับ</span></th><th scope="col"><span class="kk-th-icon"><img src="images/glowy-ore.webp" alt="" width="22" height="22">แร่เรืองรอง</span></th><th scope="col"><span class="kk-th-icon"><img src="images/starry-ore.webp" alt="" width="22" height="22">แร่ประกายดาว</span></th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><th scope="row">แร่ที่ต้องใช้</th><td id="oreShiny">0</td><td id="oreGlowy">0</td><td id="oreStarry">0</td></tr>
+                        <tr><th scope="row">ใช้เพชรซื้อแร่</th><td id="gemShiny">0</td><td id="gemGlowy">0</td><td id="gemStarry">0</td></tr>
+                    </tbody>
+                    <tfoot>
+                        <tr><th scope="row">รวมเพชร</th><td colspan="3"><span class="ec-gem-total"><span id="gemTotal">0</span><svg class="kk-icon" aria-hidden="true"><use href="#kk-gem"/></svg></span></td></tr>
+                    </tfoot>
+                </table>
             </div>
-
-            <div class="kk-stats" id="results" aria-live="polite"></div>
-        </section>
-
-        <section class="kk-card" aria-labelledby="ores-title">
-            <header class="kk-card-head">
-                <p class="kk-eyebrow">แร่ทั้งสามชนิด</p>
-                <h2 class="kk-card-title" id="ores-title">ใช้แร่อะไรอัปเกรดบ้าง</h2>
-            </header>
-            <div class="kk-rows">
-                <div class="kk-row">
-                    <span class="kk-row-icon" style="--hue: var(--ore-shiny)"><img src="images/shiny-ore.webp" alt="" width="40" height="40"></span>
-                    <div class="kk-row-body">
-                        <h3 class="kk-row-title">แร่วิบวับ</h3>
-                        <p class="kk-row-meta">ใช้อัปเกรดอุปกรณ์<span class="kk-keep">คอมมอน</span>และ<span class="kk-keep">อีปิค</span>ทุกเลเวล</p>
-                    </div>
-                    <div class="kk-row-end"><span class="kk-amount kk-amount--gem kk-amount--pill">1<span class="kk-sr"> เพชร</span><svg class="kk-amount-icon" aria-hidden="true"><use href="#kk-gem"/></svg></span></div>
-                </div>
-                <div class="kk-row">
-                    <span class="kk-row-icon" style="--hue: var(--ore-glowy)"><img src="images/glowy-ore.webp" alt="" width="40" height="40"></span>
-                    <div class="kk-row-body">
-                        <h3 class="kk-row-title">แร่เรืองรอง</h3>
-                        <p class="kk-row-meta">ใช้อัปเกรดเลเวล 3, 6, 9, 12, 15, 18, 21, 24, 27</p>
-                    </div>
-                    <div class="kk-row-end"><span class="kk-amount kk-amount--gem kk-amount--pill">5<span class="kk-sr"> เพชร</span><svg class="kk-amount-icon" aria-hidden="true"><use href="#kk-gem"/></svg></span></div>
-                </div>
-                <div class="kk-row">
-                    <span class="kk-row-icon" style="--hue: var(--ore-starry)"><img src="images/starry-ore.webp" alt="" width="40" height="40"></span>
-                    <div class="kk-row-body">
-                        <h3 class="kk-row-title">แร่ประกายดาว</h3>
-                        <p class="kk-row-meta">ใช้อัปเกรดอุปกรณ์<span class="kk-keep">อีปิค</span>เลเวล 9, 12, 15, 18, 21, 24, 27</p>
-                    </div>
-                    <div class="kk-row-end"><span class="kk-amount kk-amount--gem kk-amount--pill">35<span class="kk-sr"> เพชร</span><svg class="kk-amount-icon" aria-hidden="true"><use href="#kk-gem"/></svg></span></div>
-                </div>
-            </div>
-        </section>
-
-        <section class="kk-card" aria-labelledby="table-title">
-            <header class="kk-card-head">
-                <p class="kk-eyebrow">ตารางค่าอัปเกรด</p>
-                <h2 class="kk-card-title" id="table-title">อัตราการใช้แร่แต่ละเลเวล</h2>
-                <p class="kk-card-hint"><svg class="kk-icon" aria-hidden="true"><use href="#kk-tip"/></svg>แตะเลเวลเริ่มต้น แล้วแตะเลเวลเป้าหมายในตาราง เพื่อเลือกช่วงคำนวณได้เลย</p>
-            </header>
-            <div class="ec-tables" id="rateTables"></div>
         </section>
     </main>
 
@@ -130,7 +200,7 @@
         <p>สร้างโดยผู้เล่นแคลชเพื่อผู้เล่นแคลช · <a href="https://www.klawkla.com" target="_blank" rel="noopener noreferrer">klawkla.com</a></p>
     </footer>
 
-    <script src="script.js?v=kk-1" defer></script>
+    <script src="calc.js?v=2" defer></script>
 </body>
 
 </html>

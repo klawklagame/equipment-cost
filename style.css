@@ -3,16 +3,59 @@
    Layout on top of the KLAWKLA Tools system (kk/tokens.css, kk/kk.css).
    ============================================================ */
 
-/* Calculator: a backwards range replaces the tiles with one hint */
-.kk-stats > .kk-empty { flex-basis: 100%; padding: var(--space-5) var(--space-4); }
-.kk-stats .kk-empty-hint { margin: 0; }
+.kk-page { gap: var(--space-5); }
+@media (min-width: 720px) { .kk-page { gap: var(--space-6); } }
 
-/* Rate tables: common above epic */
-.ec-tables { display: flex; flex-direction: column; gap: var(--space-8); }
-.ec-table-block { display: flex; flex-direction: column; gap: var(--space-3); min-width: 0; }
-.ec-table-head { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2) var(--space-3); }
-.ec-table-title { margin: 0; font-family: var(--font-display); font-weight: 700; font-size: 22px; line-height: 30px; }
-.ec-table-meta { font-family: var(--font-display); font-weight: 700; font-size: 13px; line-height: 18px; letter-spacing: .04em; color: var(--ink-subtle); }
-.ec-table-head .kk-tag { margin-left: auto; }
-.kk-table tbody tr[data-lv]:focus-visible { outline-offset: -2px; }
-.ec-table-block .kk-table-note { margin: 0; }
+/* ---------- Rate tables (common, epic) ----------
+   Fixed layout so every column fits a 320px phone without sideways scroll. */
+.kk-table { table-layout: fixed; }
+.kk-table th:first-child, .kk-table td:first-child { width: 4.5em; }
+.kk-table thead th { white-space: normal; }
+.kk-table thead th:first-child { white-space: nowrap; }
+.kk-th-icon { justify-content: flex-end; }
+.kk-table thead th:first-child .kk-th-icon { justify-content: flex-start; }
+@media (max-width: 479px) {
+  .kk-table { font-size: 14px; }
+  .kk-table th:first-child, .kk-table td:first-child { width: 3.75em; }
+  .kk-table thead th { font-size: 12px; letter-spacing: 0; }
+  .kk-table tfoot th, .kk-table tfoot td { font-size: 14px; }
+  .kk-lv { min-width: 30px; font-size: 13px; }
+}
+
+/* ---------- Gem price: table on phones, ore cards on desktop ---------- */
+.kk-table.ec-price th:first-child, .kk-table.ec-price td:first-child { width: auto; }
+.ec-ore-name { display: inline-flex; align-items: center; gap: var(--space-2); }
+.ec-ore-name img { width: 24px; height: 24px; object-fit: contain; }
+.ec-gem-val { font-family: var(--font-display); font-weight: 700; color: var(--gem); }
+.ec-price-cards { display: none; }
+@media (min-width: 720px) {
+  .ec-price-table { display: none; }
+  .ec-price-cards { display: flex; }
+}
+
+/* ---------- Calculator ---------- */
+.kk-table.ec-calc-table { table-layout: auto; }
+.kk-table.ec-calc-table th:first-child, .kk-table.ec-calc-table td:first-child { width: auto; }
+.ec-calc-table thead th { white-space: nowrap; }
+.ec-calc-table tbody th {
+  text-align: left;
+  white-space: normal;
+  padding-left: var(--space-2);
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 13px;
+  line-height: 18px;
+  color: var(--ink-subtle);
+  border-bottom: 1px solid var(--line);
+}
+.ec-calc-table tbody tr:last-child th { border-bottom: 0; }
+.ec-calc-table tfoot td { color: var(--gem); }
+.ec-gem-total { display: inline-flex; align-items: center; gap: var(--space-2); font-size: 22px; line-height: 28px; }
+.ec-gem-total .kk-icon { width: 20px; height: 20px; }
+.kk-stepper-key:disabled { opacity: .4; cursor: not-allowed; }
+.kk-stepper-key:disabled:active { transform: none; }
+.ec-calc .kk-field-hint { text-align: center; }
+@media (max-width: 479px) {
+  .ec-calc .kk-seg-opt { padding: 0 var(--space-2); font-size: 15px; }
+  .ec-gem-total { font-size: 18px; }
+}
